@@ -13,9 +13,7 @@ updates:
       packages:
         patterns:
           - "*"
-    open-pull-requests-limit: 20
-    ignore:
-    - dependency-name: "Microsoft.Extensions.DependencyInjection"
+    open-pull-requests-limit: 20    
   - package-ecosystem: "github-actions"
     directory: "/.github/workflows"
     schedule:
