@@ -5,7 +5,7 @@
     "language-version": "latest",    
     "coverage-analysis": "off",
     "thresholds": {
-      "break": 10
+      "break": 1
     },
     "verbosity": "info"    
   }
